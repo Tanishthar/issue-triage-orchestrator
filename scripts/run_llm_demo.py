@@ -42,7 +42,7 @@ def run_demo():
     
     # Sample issue for demonstration
     # Use Ollama model if specified via environment variable, otherwise default
-    model = os.getenv("LLM_MODEL", "ollama:llama3.1")
+    model = os.getenv("DEFAULT_LLM_MODEL", os.getenv("LLM_MODEL", "ollama:llama3.1"))  # Support both DEFAULT_LLM_MODEL and LLM_MODEL for backward compatibility
     demo_issue = {
         "repo_url": "https://github.com/n8n-io/n8n",
         "issue_text": "The application crashes on startup when the database connection fails. Error: 'Connection refused'. This happens when the database service is not running.",

@@ -1,38 +1,28 @@
 # Minimal Multi-Agent Orchestrator — Issue Triage Workflow
 
 ### Owner: Tanish
-### Status: ✅ Production Ready - Fully functional with Ollama integration, comprehensive logging, and robust error handling.
 
-## Quick summary
+## Summary
 
 This repository implements a minimal multi-agent orchestrator for an Issue Triage workflow:
 - Input: GitHub repo + issue text
-- Workflow: **LLM-based** severity classification → repro extraction → fix proposer → failing unit test generation → dry-run PR creation (artifact)
-- Stack: FastAPI (orchestrator), Next.js + Tailwind (dashboard), **Ollama LLM agent with tool calling**, typed state with Pydantic, reliability layer (retries, backoff, circuit-breaker), tools (safe HTTP fetcher, mock vector store, executor sandbox), evaluation harness, WebSocket live logs.
+- Workflow: LLM-based severity classification → repro extraction → fix proposer → failing unit test generation → dry-run PR creation (artifact)
+- Stack: FastAPI (orchestrator), Next.js + Tailwind (dashboard), Ollama LLM agent with tool calling, typed state with Pydantic, reliability layer (retries, backoff, circuit-breaker), tools (safe HTTP fetcher, mock vector store, executor sandbox), evaluation harness, WebSocket live logs.
 
 ## Quickstart (one-command)
 
 1. Copy env (optional, falls back to mock mode if Ollama not running):
 ```bash
 cp .env.example .env
-# Optional: Set OLLAMA_BASE_URL if Ollama is not at default location
-# OLLAMA_BASE_URL=http://127.0.0.1:11434
-# Optional: Set DEFAULT_LLM_MODEL to specify which Ollama model to use
-# DEFAULT_LLM_MODEL=ollama:llama3.1
 ```
 
-**Note:** The system uses Ollama models only. Ensure Ollama is running locally at http://localhost:11434. If Ollama is not available, the system runs in mock mode with heuristic-based responses.
+Note: The system uses Ollama models only. Ensure Ollama is running locally at http://localhost:11434. If Ollama is not available, the system runs in mock mode with heuristic-based responses.
 
-**Model Selection:** You can set the `DEFAULT_LLM_MODEL` environment variable to specify which Ollama model to use by default (e.g., `ollama:llama3.1`, `ollama:llama3.2`, `ollama:mistral`). If not set, it defaults to `ollama:llama3.1`. The model can also be changed via the frontend dropdown or API request.
+Model Selection: You can set the `DEFAULT_LLM_MODEL` environment variable to specify which Ollama model to use by default (e.g., `ollama:llama3.1`, `ollama:llama3.2`, `ollama:mistral`). If not set, it defaults to `ollama:llama3.1`. The model can also be changed via the frontend dropdown or API request.
 
 2. Build & run:
 ```bash
 docker compose up --build
-```
-
-Or use the Makefile:
-```bash
-make up
 ```
 
 3. Visit:
