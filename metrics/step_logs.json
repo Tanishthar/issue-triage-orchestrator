@@ -648,5 +648,235 @@
     "timestamp": "2025-11-17T14:18:37.109131",
     "step": "start_orchestration",
     "message": "Final total tool calls: 3"
+  },
+  {
+    "timestamp": "2025-12-07T11:01:31.393387",
+    "step": "startup",
+    "message": "Ollama probe status: unhealthy - Ollama is not reachable at any of the probe URLs: ['http://host.docker.internal:11434', 'http://host.docker.internal:11434', 'http://host.docker.internal:11434']"
+  },
+  {
+    "timestamp": "2025-12-07T11:01:48.958774",
+    "step": "startup",
+    "message": "Ollama probe status: unhealthy - Ollama is not reachable at any of the probe URLs: ['http://host.docker.internal:11434', 'http://host.docker.internal:11434', 'http://host.docker.internal:11434']"
+  },
+  {
+    "timestamp": "2025-12-07T11:05:25.154093",
+    "step": "startup",
+    "message": "Ollama probe status: healthy - Ollama is reachable at http://host.docker.internal:11434"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.769605",
+    "step": "start_orchestration",
+    "message": "Received issue: HTTP Pagination with POST Request Body Parameters - $pageCount not incrementing when in array"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.781929",
+    "step": "tool_tracking",
+    "message": "Initialized tool call counter: 0"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.798158",
+    "step": "start_orchestration",
+    "message": "Using LLM model: ollama:gpt-oss:120b-cloud"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.808857",
+    "step": "llm_agent",
+    "message": "Initialized Ollama client with model: gpt-oss:120b-cloud (base_url: http://host.docker.internal:11434)"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.816922",
+    "step": "llm_agent",
+    "message": "Registered tool: fetch_url"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.827037",
+    "step": "llm_agent",
+    "message": "Registered tool: search_documentation"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.841059",
+    "step": "llm_agent",
+    "message": "Registered tool: check_code_syntax"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.849361",
+    "step": "tool_wrappers",
+    "message": "Registered all tools with LLM agent"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.856959",
+    "step": "start_orchestration",
+    "message": "Initialized LLM agent with model ollama:gpt-oss:120b-cloud (base_url: http://host.docker.internal:11434) and tools"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.865556",
+    "step": "llm_agent",
+    "message": "No tools available for this LLM call"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:40.877783",
+    "step": "llm_agent",
+    "message": "Making API call to http://host.docker.internal:11434/api/chat"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.003644",
+    "step": "llm_agent",
+    "message": "No tool calls in Ollama response"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.016825",
+    "step": "llm_classify",
+    "message": "Classified severity: medium"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.022823",
+    "step": "start_orchestration",
+    "message": "Issue classified as medium by LLM"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.033116",
+    "step": "tool_usage",
+    "message": "Used tool: fetch_url"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.334381",
+    "step": "start_orchestration",
+    "message": "Fetched README from provided URL (https://github.com/n8n-io/n8n/blob/master/README.md) len=10000"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.382721",
+    "step": "start_orchestration",
+    "message": "Indexed README into vector store"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.401803",
+    "step": "tool_usage",
+    "message": "Used tool: search_documentation"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.416483",
+    "step": "start_orchestration",
+    "message": "Found 2 relevant docs in vector store"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.430993",
+    "step": "llm_agent",
+    "message": "No tools available for this LLM call"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:43.446477",
+    "step": "llm_agent",
+    "message": "Making API call to http://host.docker.internal:11434/api/chat"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:46.846132",
+    "step": "llm_agent",
+    "message": "No tool calls in Ollama response"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:46.859358",
+    "step": "llm_extract_repro",
+    "message": "Extracted 22 repro steps"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:46.874364",
+    "step": "start_orchestration",
+    "message": "Extracted 5 repro steps using LLM"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:46.888941",
+    "step": "llm_reasoning",
+    "message": "Iteration 1: Processing query"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:46.902335",
+    "step": "llm_reasoning",
+    "message": "Available tools for LLM: ['fetch_url', 'search_documentation', 'check_code_syntax']"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:46.915762",
+    "step": "llm_agent",
+    "message": "Passing 3 tools to Ollama for function calling: ['fetch_url', 'search_documentation', 'check_code_syntax']"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:46.929052",
+    "step": "llm_agent",
+    "message": "Making API call to http://host.docker.internal:11434/api/chat"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.010662",
+    "step": "llm_agent",
+    "message": "Found 1 tool calls in message"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.023501",
+    "step": "llm_reasoning",
+    "message": "LLM requested 1 tool calls"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.035691",
+    "step": "llm_reasoning",
+    "message": "Completed reasoning after 1 iterations"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.049575",
+    "step": "start_orchestration",
+    "message": "LLM reasoning completed with 1 iterations"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.062141",
+    "step": "start_orchestration",
+    "message": "LLM tool calls made: 0"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.076226",
+    "step": "start_orchestration",
+    "message": "Total tool calls made: 2"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.086765",
+    "step": "llm_agent",
+    "message": "No tools available for this LLM call"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:48.098415",
+    "step": "llm_agent",
+    "message": "Making API call to http://host.docker.internal:11434/api/chat"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:55.121222",
+    "step": "llm_agent",
+    "message": "No tool calls in Ollama response"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:55.130457",
+    "step": "llm_propose_fix",
+    "message": "Generated fix sketch (1590 chars) and test code (965 chars)"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:55.136523",
+    "step": "start_orchestration",
+    "message": "Generated fix sketch and failing test using LLM"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:55.146260",
+    "step": "tool_usage",
+    "message": "Used tool: check_code_syntax"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:55.154458",
+    "step": "start_orchestration",
+    "message": "Executor check for generated test:   File \"/tmp/tmpxac_fz9g/candidate.py\", line 19\n    assert data[\"pageCount\"] == 2, f\"Expected pageCount to be 2, got {data[\"pageCount\"]}\"\n                                                                            ^^^^^^^^^\nSyntaxError: f-string: unmatched '['\n"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:55.176212",
+    "step": "start_orchestration",
+    "message": "Created dry-run PR: dry://pr/1a07b475"
+  },
+  {
+    "timestamp": "2025-12-07T11:08:55.182197",
+    "step": "start_orchestration",
+    "message": "Final total tool calls: 3"
   }
 ]
